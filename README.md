@@ -1,0 +1,10 @@
+# Generative AI Course
+
+Python assignments for the TuteDude Generative AI course.
+
+- Assignment 1: Data Structures
+- Assignment 2: Control Flow (tasks 1, 2, 3 and 5)
+- Assignment 3: Functions
+- Assignment 4: File Handling
+
+Run each Python script with Python 3 from its assignment folder. No external dependencies are required. For Assignment 4, run tasks 1–4 in order.
