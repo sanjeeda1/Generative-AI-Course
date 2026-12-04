@@ -37,3 +37,5 @@ Install requirements in each folder, then run assignment16.py or assignment17.py
 - [Assignment 18: Text Vectorization Techniques](Assignment18_Text_Vectorization/)
 
 Install its requirements and run `python assignment18.py` from its folder.
+
+- [Assignment 19: Word2Vec Text Embeddings](Assignment19_Word2Vec/)

@@ -1,0 +1,4 @@
+gensim>=4.4
+nltk
+pandas
+numpy
