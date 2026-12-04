@@ -1,0 +1,9 @@
+Personal Knowledge Assistant
+
+Document ingestion is the first stage of a knowledge assistant. A loader converts source files into document objects containing text and metadata. Metadata can identify the original file, page or row.
+
+Text splitting divides long documents into smaller pieces. A fixed length splitter uses a character budget. Recursive splitting prefers natural boundaries such as paragraphs and words when possible.
+
+Chunk overlap preserves nearby context across boundaries. For example, a product description may contain a warranty condition at the end of a paragraph. Keeping some overlapping text can help preserve the relationship.
+
+A future retrieval system can search these chunks to find relevant information. This assignment stops at preprocessing and does not call a language model or create a vector database.

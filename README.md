@@ -41,3 +41,8 @@ Install its requirements and run `python assignment18.py` from its folder.
 - [Assignment 19: Word2Vec Text Embeddings](Assignment19_Word2Vec/)
 
 - [Assignment 20: Movie Recommendation System](Assignment20_Recommendation_System/)
+
+- [Assignment 21: LangChain Document Loaders & Text Splitters](Assignment21_LangChain/)
+- [Assignment 22: Embedding Models, Vector Stores & Similarity Search](Assignment22_Embeddings/)
+
+Install each assignment's requirements and run its Python script. Assignment 22 requires the selected embedding backend to be configured.
