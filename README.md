@@ -16,3 +16,7 @@ Python assignments for the TuteDude Generative AI course.
 - [Assignment 12: Seaborn](Assignment12_Seaborn/)
 
 Run each Python script with Python 3 from its assignment folder. Assignments 1–7 need no external dependencies. For Assignment 4, run tasks 1–4 in order. For Assignment 5, run `python main.py`. For Assignment 8, install dependencies using its `requirements.txt` and run each app with `python -m streamlit run <filename>.py`. For Assignment 9, install dependencies using its `requirements.txt` and run each task with Python. For Assignment 10, install its requirements and run `python assignment10.py` to execute all nine tasks and generate four charts. For Assignment 11, install its requirements and run `python assignment11.py` to generate eight charts. For Assignment 12, install its requirements and run `python assignment12.py` from its folder.
+
+- [Assignment 13: Data Gathering, Preprocessing & EDA](Assignment13_EDA/)
+
+For Assignment 13, install its requirements and run `python assignment13.py` from its folder. TMDB requests require your own API key.

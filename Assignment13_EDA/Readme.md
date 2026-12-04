@@ -1,0 +1,5 @@
+# Assignment 13: Data Gathering, Preprocessing & EDA
+
+Ten tasks in assignment13.py. Install with `python -m pip install -r requirements.txt` and run `python assignment13.py` from this folder. Supply your own TMDB v3 API key at the prompt (never commit it); press Enter to skip. SQLite and output charts are generated automatically. No ML training.
+
+Dataset: Fisher Iris, available on [Kaggle](https://www.kaggle.com/datasets/uciml/iris). Included CSV is adapted from the [scikit-learn public dataset file](https://github.com/scikit-learn/scikit-learn/blob/main/sklearn/datasets/data/iris.csv), not downloaded directly from Kaggle. For strict submission compliance replace iris.csv with the Kaggle data converted to the same five column names (remove Id and normalize species labels). No scikit-learn is imported by the assignment. JSON and employee records are illustrative. Lecture-specific chart/cleaning coverage cannot be verified; common chart types are included. Species is label encoded as target; all predictors are numerical.
