@@ -33,3 +33,7 @@ For Assignment 15, install its requirements and run `python assignment15.py` fro
 - [Assignment 17: Text Cleaning, Preprocessing & NLP Pipeline](Assignment17_NLP/)
 
 Install requirements in each folder, then run assignment16.py or assignment17.py respectively.
+
+- [Assignment 18: Text Vectorization Techniques](Assignment18_Text_Vectorization/)
+
+Install its requirements and run `python assignment18.py` from its folder.
