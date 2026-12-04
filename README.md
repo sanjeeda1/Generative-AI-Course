@@ -7,5 +7,6 @@ Python assignments for the TuteDude Generative AI course.
 - Assignment 3: Functions
 - Assignment 4: File Handling
 - [Assignment 5: Modules and Packages](Assignment5_Modules_Packages/)
+- [Assignment 6: Exception Handling](Assignment6_Exception_Handling/)
 
 Run each Python script with Python 3 from its assignment folder. No external dependencies are required. For Assignment 4, run tasks 1–4 in order. For Assignment 5, run `python main.py`.
