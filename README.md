@@ -24,3 +24,7 @@ For Assignment 13, install its requirements and run `python assignment13.py` fro
 - [Assignment 14: Feature Engineering, Encoding, Scaling & Pipelines](Assignment14_Feature_Engineering/)
 
 For Assignment 14, install its requirements and run `python assignment14.py` from its folder.
+
+- [Assignment 15: Core Algorithms, Metrics & Model Behavior](Assignment15_Core_Algorithms/)
+
+For Assignment 15, install its requirements and run `python assignment15.py` from its folder.
