@@ -1,0 +1,2 @@
+# Assignment 16: SVM, Trees, Ensembles & Validation
+Six visible tasks plus optional KMeans. Iris dataset reused from Assignment 15, public scikit-learn copy, also available at https://www.kaggle.com/datasets/uciml/iris (not directly downloaded from Kaggle). Duplicate rows removed. Stratified 80/20 split; validation and five-fold CV use training only. Impurity-based feature importance is not causal. Run `python -m pip install -r requirements.txt` then `python assignment16.py` from this folder. Generates four charts and metrics.csv.

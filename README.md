@@ -28,3 +28,8 @@ For Assignment 14, install its requirements and run `python assignment14.py` fro
 - [Assignment 15: Core Algorithms, Metrics & Model Behavior](Assignment15_Core_Algorithms/)
 
 For Assignment 15, install its requirements and run `python assignment15.py` from its folder.
+
+- [Assignment 16: SVM, Trees, Ensembles & Validation](Assignment16_Ensembles/)
+- [Assignment 17: Text Cleaning, Preprocessing & NLP Pipeline](Assignment17_NLP/)
+
+Install requirements in each folder, then run assignment16.py or assignment17.py respectively.
