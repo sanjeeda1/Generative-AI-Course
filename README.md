@@ -12,5 +12,6 @@ Python assignments for the TuteDude Generative AI course.
 - [Assignment 8: Streamlit](Assignment8_Streamlit/)
 - [Assignment 9: NumPy](Assignment9_NumPy/)
 - [Assignment 10: Pandas](Assignment10_Pandas/)
+- [Assignment 11: Matplotlib](Assignment11_Matplotlib/)
 
-Run each Python script with Python 3 from its assignment folder. Assignments 1–7 need no external dependencies. For Assignment 4, run tasks 1–4 in order. For Assignment 5, run `python main.py`. For Assignment 8, install dependencies using its `requirements.txt` and run each app with `python -m streamlit run <filename>.py`. For Assignment 9, install dependencies using its `requirements.txt` and run each task with Python. For Assignment 10, install its requirements and run `python assignment10.py` to execute all nine tasks and generate four charts.
+Run each Python script with Python 3 from its assignment folder. Assignments 1–7 need no external dependencies. For Assignment 4, run tasks 1–4 in order. For Assignment 5, run `python main.py`. For Assignment 8, install dependencies using its `requirements.txt` and run each app with `python -m streamlit run <filename>.py`. For Assignment 9, install dependencies using its `requirements.txt` and run each task with Python. For Assignment 10, install its requirements and run `python assignment10.py` to execute all nine tasks and generate four charts. For Assignment 11, install its requirements and run `python assignment11.py` to generate eight charts.
