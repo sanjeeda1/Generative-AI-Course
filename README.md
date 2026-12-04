@@ -9,5 +9,6 @@ Python assignments for the TuteDude Generative AI course.
 - [Assignment 5: Modules and Packages](Assignment5_Modules_Packages/)
 - [Assignment 6: Exception Handling](Assignment6_Exception_Handling/)
 - [Assignment 7: Object-Oriented Programming](Assignment7_OOP/)
+- [Assignment 8: Streamlit](Assignment8_Streamlit/)
 
-Run each Python script with Python 3 from its assignment folder. No external dependencies are required. For Assignment 4, run tasks 1–4 in order. For Assignment 5, run `python main.py`.
+Run each Python script with Python 3 from its assignment folder. Assignments 1–7 need no external dependencies. For Assignment 4, run tasks 1–4 in order. For Assignment 5, run `python main.py`. For Assignment 8, install dependencies using its `requirements.txt` and run each app with `python -m streamlit run <filename>.py`.
