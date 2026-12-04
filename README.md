@@ -20,3 +20,7 @@ Run each Python script with Python 3 from its assignment folder. Assignments 1â€
 - [Assignment 13: Data Gathering, Preprocessing & EDA](Assignment13_EDA/)
 
 For Assignment 13, install its requirements and run `python assignment13.py` from its folder. TMDB requests require your own API key.
+
+- [Assignment 14: Feature Engineering, Encoding, Scaling & Pipelines](Assignment14_Feature_Engineering/)
+
+For Assignment 14, install its requirements and run `python assignment14.py` from its folder.
