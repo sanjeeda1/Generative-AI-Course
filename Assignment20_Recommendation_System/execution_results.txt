@@ -1,0 +1,6 @@
+Synthetic fixture test: 8 rows, 2 columns; TF-IDF shape (8, 47); cosine matrix (8, 8).
+Space Journey -> Planet Mission (0.4030), Alien Expedition (0.3069)
+Planet Mission -> Space Journey (0.4030), Alien Expedition (0.1433)
+Alien Expedition -> Space Journey (0.3069), Planet Mission (0.1433)
+Assertions passed: self exclusion, result limit, sorted scores, unknown title.
+All Python files compiled. Real Kaggle dataset and Streamlit runtime not tested.

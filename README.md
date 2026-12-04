@@ -39,3 +39,5 @@ Install requirements in each folder, then run assignment16.py or assignment17.py
 Install its requirements and run `python assignment18.py` from its folder.
 
 - [Assignment 19: Word2Vec Text Embeddings](Assignment19_Word2Vec/)
+
+- [Assignment 20: Movie Recommendation System](Assignment20_Recommendation_System/)
