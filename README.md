@@ -6,5 +6,6 @@ Python assignments for the TuteDude Generative AI course.
 - Assignment 2: Control Flow (tasks 1, 2, 3 and 5)
 - Assignment 3: Functions
 - Assignment 4: File Handling
+- [Assignment 5: Modules and Packages](Assignment5_Modules_Packages/)
 
-Run each Python script with Python 3 from its assignment folder. No external dependencies are required. For Assignment 4, run tasks 1–4 in order.
+Run each Python script with Python 3 from its assignment folder. No external dependencies are required. For Assignment 4, run tasks 1–4 in order. For Assignment 5, run `python main.py`.
